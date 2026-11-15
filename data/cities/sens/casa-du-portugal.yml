@@ -7,5 +7,6 @@ city: Sens
 street: Rue d'Alsace-Lorraine
 housenumber: "23"
 phone: +33 3 86 95 16 61
-opening_hours: ""
+opening_hours: Mo,Tu,Th,Fr 09:00-12:00,14:30-19:00; Sa 09:00-19:00; Su 09:00-12:00;
+    We off
 website: https://www.casaduportugal.fr/
